@@ -1,12 +1,12 @@
 ## Reactions Web Requirements
 ---
-Target release: 1.0
-Epic: [Development](https://github.com/lynnkays/reactions/projects/1)
-Document Status: Draft
-Document Owner: Kaylynn Diaz-Schott
-Designer: Kaylynn Diaz-Schott
-Developers: Kaylynn Diaz-Schott
-QA: Kaylynn Diaz-Schott
+Target release: 1.0<br/>
+Epic: [Development](https://github.com/lynnkays/reactions/projects/1)<br/>
+Document Status: Draft<br/>
+Document Owner: Kaylynn Diaz-Schott<br/>
+Designer: Kaylynn Diaz-Schott<br/>
+Developers: Kaylynn Diaz-Schott<br/>
+QA: Kaylynn Diaz-Schott<br/>
 
 ---
 
